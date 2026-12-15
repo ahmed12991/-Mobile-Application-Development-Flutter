@@ -17,3 +17,12 @@ void main() {
   print(names); // [Ali, Omar]
   print(names.length); // 2
 }
+/*
+List<String> names = ["Ahmed", "Ali"];
+
+List<int> numbers = [10, 20, 30];
+
+List<double> prices = [10.5, 20.5];
+
+
+*/
