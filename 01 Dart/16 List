@@ -1,0 +1,19 @@
+//[List]=> نوع من انواع البيانات بنستخدمه علشان نخزن مجموعه من القيم في متغير واحد بدل ما كل شويه نعمل متغير
+/*
+  list + <data type> + variable = [ value   ]
+  لو محطتش نوع بيانات هيعتبرها دايناميك
+  .add() => اضافه عنصر
+  .remove() => حذف عنمصر
+  .length => معرفه عدد العناصر الموجوده
+
+  */
+void main() {
+  List<String> names = ["Ahmed", "Ali", "Omar"];
+  print(names[0]); // Ahmed
+  print(names[1]); // Ali
+
+  names.add("Omar"); // إضافة اسم
+  names.remove("Ahmed"); // حذف اسم
+  print(names); // [Ali, Omar]
+  print(names.length); // 2
+}
